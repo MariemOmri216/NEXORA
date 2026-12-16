@@ -1,0 +1,31 @@
+# Dependencies and builds
+node_modules/
+dist/
+dist-server/
+*.tsbuildinfo
+
+# Local desktop/project metadata
+.freebuff/
+.cloud-attachments/
+tmp-preview/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.secrets/
+secrets/
+credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Embedded database files
+server/data/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
